@@ -36,8 +36,8 @@ DIR_AMOSTRAS   = Path(__file__).resolve().parent / "amostragem-fracionada"
 DIR_RESULTADOS = Path(__file__).resolve().parent / "resultados-lpa"
 
 # Hiperparametros do LPA
-# n_neighbors: vizinhos no grafo KNN — valor menor = mais rapido, menor propagacao
-# max_iter   : limite de iteracoes — 100 e suficiente para convergencia pratica
+# n_neighbors: vizinhos no grafo KNN 
+# max_iter   : limite de iteracoes 
 # tol        : tolerancia de convergencia
 N_VIZINHOS = 7
 MAX_ITER   = 100
